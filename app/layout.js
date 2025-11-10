@@ -20,10 +20,14 @@ export default function RootLayout({ children }) {
   return (
     <html lang="en">
       <body
-        className={`${geistSans.variable} ${geistMono.variable} antialiased`}
+    
+  
       >
-        {children}
+        <div className="bg-black/50 min-h-screen w-full backdrop-blur-sm">
+          {children}
+        </div>
       </body>
     </html>
   );
 }
+
